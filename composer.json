@@ -1,0 +1,41 @@
+{
+    "name": "webmintydotcom/laravel-person-name",
+    "description": "A Laravel validation rule to validate a person's first and last name.",
+    "keywords": ["laravel", "validation", "name", "person", "first-name", "last-name"],
+    "license": "MIT",
+    "type": "library",
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0|^13.0",
+        "illuminate/validation": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0",
+        "pestphp/pest": "^3.0",
+        "pestphp/pest-plugin-laravel": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Webminty\\PersonName\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Webminty\\PersonName\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Webminty\\PersonName\\PersonNameServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}
